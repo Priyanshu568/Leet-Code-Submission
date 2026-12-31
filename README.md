@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0128-longest-consecutive-sequence) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0238-product-of-array-except-self](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0238-product-of-array-except-self) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Prefix Sum
@@ -28,4 +29,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0128-longest-consecutive-sequence) |
+## Two Pointers
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
