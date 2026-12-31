@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0016-3sum-closest) |
 | [0128-longest-consecutive-sequence](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0238-product-of-array-except-self](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0238-product-of-array-except-self) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0016-3sum-closest) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Binary Search
 |  |
@@ -43,4 +45,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Priyanshu568/Leet-Code-Submission/tree/master/0016-3sum-closest) |
 <!---LeetCode Topics End-->
